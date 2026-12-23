@@ -87,7 +87,7 @@
         <dependency>
             <groupId>com.tencentcloudapi</groupId>
             <artifactId>tencentcloud-sdk-java</artifactId>
-            <version>3.1.1355</version>
+            <version>3.2.75</version>
         </dependency>
         <!-- Tencent Cloud COS SDK -->
         <!-- 排除带漏洞的传递依赖：bcprov-jdk15on(多个高危CVE)、tencentcloud-sdk-java-kms(okhttp2/jaxb-api，项目未使用COS KMS加密) -->
